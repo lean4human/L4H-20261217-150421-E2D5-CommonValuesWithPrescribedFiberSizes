@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-150421-E2D5-CommonValuesWithPrescribedFiberSizes",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "3f9e3b0113505617554258d7a8eefd5c7d7603a29d902079a8c9528fd44bc918",
+      "source": {
+        "revision": "f4a580e021fd021062fde82e5c53f09826194ea2",
+        "path": "README.md",
+        "sha256": "136a094a170ffacbdb2a28500108dd243251f91f3a5d5b9b74c7caf6a3dbf70b",
+        "authors": [
+          "Kevin Ford",
+          "Florian Luca",
+          "Carl Pomerance"
+        ],
+        "locator": "§5(1), Conjecture 1, PDF p. 11",
+        "prior_credit": "Ford, Luca and Pomerance proposed Conjecture 1. They credit Schinzel with deriving it from his Hypothesis H in a private communication and point to their reference [27]."
+      },
+      "reading": {
+        "en": {
+          "statement": "For each positive integer $n$, let $\\varphi(n)$ be the number of integers from $1$ to $n$ that are coprime to $n$, and let $\\sigma(n)$ be the sum of the positive divisors of $n$.\n\nIs it true that for every pair of integers $k\\ge 1$ and $\\ell\\ge 2$ there is a positive integer $m$ with exactly the following numbers of distinct positive preimages?\n\n$$\n\\#\\{a\\in\\mathbb{Z}_{>0} : \\varphi(a)=m\\}=\\ell,\n\\qquad\n\\#\\{b\\in\\mathbb{Z}_{>0} : \\sigma(b)=m\\}=k.\n$$",
+          "title": "Common values of the totient and divisor-sum functions with prescribed preimage counts",
+          "value": "The declaration fixes the two exact preimage counts of a single positive common value for every allowed pair of counts. It gives a formal target for deciding whether all these pairs occur."
+        },
+        "zh": {
+          "statement": "对每个正整数 $n$，令 $\\varphi(n)$ 为从 $1$ 到 $n$ 与 $n$ 互素的整数个数，令 $\\sigma(n)$ 为 $n$ 的所有正因子之和。\n\n对每一对满足 $k\\ge 1$ 和 $\\ell\\ge 2$ 的整数 $k,\\ell$，是否都存在一个正整数 $m$，使两种函数的不同正整数原像个数分别恰好如下？\n\n$$\n\\#\\{a\\in\\mathbb{Z}_{>0} : \\varphi(a)=m\\}=\\ell,\n\\qquad\n\\#\\{b\\in\\mathbb{Z}_{>0} : \\sigma(b)=m\\}=k.\n$$",
+          "title": "欧拉函数与因子和函数具有指定原像数的公共值",
+          "value": "该声明对每一对允许的原像数，精确定义了同一个正整数公共值应满足的两个原像计数，为验证这些计数能否全部实现给出形式化目标。"
+        }
+      }
+    }
+  }
 }
